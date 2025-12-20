@@ -36,3 +36,5 @@ adb -s emulator-5554 install app-alpha-universal-release.apk
 ```bash
 ./gradlew test --tests tests.WikipediaMobileTests
 ```
+### Результат
+![img.png](img.png)
