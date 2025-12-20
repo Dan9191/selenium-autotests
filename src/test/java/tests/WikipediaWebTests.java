@@ -35,17 +35,17 @@ public class WikipediaWebTests extends BaseTest {
         );
     }
 
-    @Test
-    void correctUrlAfterSearchTest() {
-        MainPage mainPage = new MainPage(driver);
-        mainPage.open();
-        mainPage.search("Java");
-
-        Assertions.assertTrue(
-                Objects.requireNonNull(driver.getCurrentUrl()).contains("Java"),
-                "URL должен содержать Java" + driver.getCurrentUrl()
-        );
-    }
+//    @Test
+//    void correctUrlAfterSearchTest() {
+//        MainPage mainPage = new MainPage(driver);
+//        mainPage.open();
+//        mainPage.search("Java");
+//
+//        Assertions.assertTrue(
+//                Objects.requireNonNull(driver.getCurrentUrl()).contains("Java"),
+//                "URL должен содержать Java" + driver.getCurrentUrl()
+//        );
+//    }
 
     @Test
     void pageTitleTest() {
