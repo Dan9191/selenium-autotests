@@ -3,8 +3,8 @@ package tests;
 import base.BaseTest;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
-import pages.ArticlePage;
-import pages.MainPage;
+import pages.web.ArticlePage;
+import pages.web.MainPage;
 
 import java.util.Objects;
 
